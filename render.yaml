@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: enroll-440
+    runtime: static
+    buildCommand: echo ok
+    staticPublishPath: .
+    headers:
+      - path: /Enroll-440-PC.exe
+        name: Content-Type
+        value: application/octet-stream
+      - path: /Enroll-440-PC.exe
+        name: Content-Disposition
+        value: attachment; filename="Enroll-440-PC.exe"
